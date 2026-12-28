@@ -1,15 +1,13 @@
 # Noetic Margins: authorship and intellectual property
 
-**Draft for review.** Public credit:
+Public credit:
 
 > Noetic Margins. Created and developed by Matthew Graham.
 > Published under the MG Design brand.
 
-The proposed licensor is the individual creator, **only for rights they
+The licensor is the individual creator, **only for rights they
 hold**. The brand credit is not a claim of a separate legal entity, registered
 trademark, ownership transfer or verified Windows publisher identity.
-Confirm ownership of code and artwork and review any
-applicable employment, institutional or assignment agreements before adoption.
 
 ## Development and attribution
 
@@ -22,7 +20,7 @@ ideas or material that does not qualify for copyright protection.
 
 ## Names, artwork and research
 
-The proposed license permits displaying the bundled name and artwork during
+The license permits displaying the bundled name and artwork during
 permitted use and demonstrations. It does not grant a general right to use
 the Noetic Margins name, logo or MG Design branding for another product.
 Accurate identification and citation do not imply endorsement.
@@ -35,7 +33,7 @@ or a mandatory citation condition.
 
 ## Permissions
 
-See the [proposed license](LICENSE-DRAFT.md) and [component notices](THIRD_PARTY_NOTICES.md).
+See the [license](LICENSE.md) and [component notices](THIRD_PARTY_NOTICES.md).
 Contact Matthew Graham at [hello@mgdesign.com](mailto:hello@mgdesign.com)
 for permission requests or feedback. Do not solicit code
 contributions until terms for using and distributing contributions are defined.

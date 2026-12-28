@@ -1,13 +1,13 @@
 # Third-party notices: Noetic Margins 2.0 Preview 2
 
-**Working inventory, not a complete redistribution notice.** The proposed
-application license does not replace the licenses below. Do not distribute
-this preview as a cleared public release. Links are references, not a
-substitute for required license texts, source or notices.
+The [application license](LICENSE.md) does not replace third-party licenses.
+For [Preview 2](https://github.com/matthewgraham785/noetic-margins/releases/tag/v2.0.0-preview.2),
+read this update alongside the earlier notice bundled in Setup.
+Download Noetic-Margins-Qt-Notices.zip for supplemental texts and inventories.
 
 ## Qt libraries and recipient rights
 
-This audit build uses Qt, PySide6 and Shiboken under the proposed LGPLv3
+This preview uses Qt, PySide6 and Shiboken under the LGPLv3
 distribution route. See [LGPLv3](assets/licenses/LGPL-3.0-only.txt) and
 [GPLv3](assets/licenses/GPL-3.0-only.txt). Recipients may modify or replace
 covered libraries and reverse engineer for debugging those modifications.
@@ -16,7 +16,9 @@ the relevant DLLs under `_internal/PySide6` or `_internal/shiboken6` with
 interface-compatible Windows x64 builds, preserving filenames and plugin
 subdirectories. Run the copied EXE and check the changed library loads.
 See the [source inventory and checksums](assets/licenses/Qt-sources.txt).
-Public delivery and verification of exact build inputs remain outstanding.
+Use Noetic-Margins-Preview-2-Qt-sources.zip **and** Qt-PDF-source-supplement.zip.
+Follow the supplement README to apply the matching PDF and Chromium sources.
+The base archive alone predates the shipped PDF revision.
 
 ## Notices bundled in the audit candidate
 
@@ -49,7 +51,7 @@ Widgets, Qt translations and plugins for platforms, styling, touch, network,
 TLS, icons and image formats. The installed PySide6 PDF wheel is 6.12.1.140.
 Do not infer PDFium or codec notices from the Qt wrapper's license.
 
-## Release checks
+## Maintainer checklist for future builds
 
 1. Confirm native touch and assistive input on Windows. Review prior
    distribution separately; changing a future build does not change earlier copies.

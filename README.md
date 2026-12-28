@@ -9,7 +9,11 @@ A local-first academic research workspace built with Python and PySide6.
 I built it to keep the questions I ask before reading a paper alongside the
 notes I take while reading and the conclusions I reach afterward.
 
-[Academic portfolio](PORTFOLIO.md) · [Screenshot gallery](GALLERY.md) · [Run from source](#how-to-run) · [Full guide](GUIDE.md)
+[Download Windows x64 Preview 2](https://github.com/matthewgraham785/noetic-margins/releases/tag/v2.0.0-preview.2) · [Academic portfolio](PORTFOLIO.md) · [Screenshot gallery](GALLERY.md) · [Run from source](#how-to-run) · [Full guide](GUIDE.md)
+
+Choose the Setup executable under Assets. This unsigned preview runs on Windows
+10 or 11 x64 without Python. See the release notes for prerequisites, checksums
+and backup instructions.
 
 ![A fictional paper open beside personal notes about how to interpret trust](docs/images/reading.png)
 
@@ -83,13 +87,8 @@ Both start with the same empty local library on a fresh checkout.
 
 ## Licensing status
 
-The [proposed personal and academic use license](LICENSE-DRAFT.md) is
-**not yet in effect**. It proposes source-available terms, not an open-source
-license. See [authorship and branding](INTELLECTUAL_PROPERTY.md) and
-[third-party notices](THIRD_PARTY_NOTICES.md). Public distribution is on
-hold pending dependency review.
-
-The first public release is planned for source code and documentation only.
-The [gallery](GALLERY.md) shows the Windows preview. The installer remains
-internal while redistribution checks are underway.
+The [personal and academic use license](LICENSE.md) covers the original
+software and documentation, including Windows Preview 2. It is source-available,
+not open source. See [authorship and branding](INTELLECTUAL_PROPERTY.md) and
+[third-party notices](THIRD_PARTY_NOTICES.md).
 See the [font, icon and library acknowledgments](assets/licenses/).

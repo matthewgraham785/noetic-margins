@@ -1,14 +1,11 @@
 # Noetic Margins: personal and academic use license
 
-**Draft for review only. Not in effect.** This document does not currently
-grant permission. Before adoption, confirm ownership and third-party
-compliance and approve a dated version.
-This is a proposed source-available license, not an open-source license.
+This is a source-available license, not an open-source license.
 
-- Proposed licensor: Matthew Graham
+- Licensor: Matthew Graham
 - Publishing brand: MG Design
 - Permission requests: [hello@mgdesign.com](mailto:hello@mgdesign.com)
-- Version and effective date: [pending approval]
+- Version and effective date: 1.0, 2026-12-28
 
 ## 1. Scope
 
