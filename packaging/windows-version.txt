@@ -1,0 +1,26 @@
+VSVersionInfo(
+    ffi=FixedFileInfo(
+        filevers=(2, 0, 0, 2),
+        prodvers=(2, 0, 0, 2),
+        mask=0x3F,
+        flags=0x02,
+        OS=0x40004,
+        fileType=0x01,
+        subtype=0,
+        date=(0, 0)
+    ),
+    kids=[
+        StringFileInfo([
+            StringTable('040904B0', [
+                StringStruct('CompanyName', 'MG Design'),
+                StringStruct('FileDescription', 'Noetic Margins'),
+                StringStruct('FileVersion', '2.0.0.2'),
+                StringStruct('InternalName', 'Noetic Margins'),
+                StringStruct('OriginalFilename', 'Noetic Margins.exe'),
+                StringStruct('ProductName', 'Noetic Margins'),
+                StringStruct('ProductVersion', '2.0.0-preview.2')
+            ])
+        ]),
+        VarFileInfo([VarStruct('Translation', [1033, 1200])])
+    ]
+)

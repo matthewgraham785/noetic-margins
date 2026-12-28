@@ -1,0 +1,21 @@
+Noetic Margins: Qt source inventory (Windows x64)
+These are upstream source inputs, not proof of a complete corresponding
+source release. Match against the wheel build recipes before publication.
+Provide the verified archives, build scripts and any applicable patches
+alongside the installer at no additional charge. Do not rely on these links
+remaining available. Qt PDF comes from Qt WebEngine, not qtbase.
+
+https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtbase-everywhere-src-6.12.1.tar.xz
+https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz
+https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtimageformats-everywhere-src-6.12.1.tar.xz
+https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qttranslations-everywhere-src-6.12.1.tar.xz
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/pyside-setup-everywhere-src-6.12.1.tar.xz
+https://download.qt.io/official_releases/qtwebengine/6.140/6.140.0/src/qtwebengine-everywhere-src-6.140.0.tar.xz
+
+SHA-256:
+0AA1CC6FCCAD1A3D326C01A793597D2C7CC9C81A9DA2C2DD37E5D0BAB04F2300  pyside-setup-everywhere-src-6.12.1.tar.xz
+CD837BB9FD631E20439A04EAA0C2F252F19AD92FDF5ADF10229D0FBC2FAB2D53  qtbase-everywhere-src-6.12.1.tar.xz
+20A40732228CF0734C5B2335D4A816C1CAB97DCDCC6D13073C0B1065E1C6C608  qtimageformats-everywhere-src-6.12.1.tar.xz
+6A7157A9A0556A129AE6582C7FBE57A0D6C0B83083CFCBD38D5D4A93B30C46E1  qtsvg-everywhere-src-6.12.1.tar.xz
+5D537A0B849DF9A0586FB20435CE232BC3E21E95025134F6EA8F5CC19622158A  qttranslations-everywhere-src-6.12.1.tar.xz
+82352854A1D01DFE6ABEEFAF023554E4722C1D7DF48BA3CE0078F6C0A9C7E1A3  qtwebengine-everywhere-src-6.140.0.tar.xz

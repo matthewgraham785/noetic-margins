@@ -1,0 +1,31 @@
+# Local development journal
+PRIVATE_DEV_LOG.md
+LEARNING_LOG.md
+
+# Local research data
+papers.json
+papers.json.tmp
+.papers-*.tmp
+backups/
+drafts/
+recycle_bin/
+exports/
+
+# Local Python environment and cache
+.venv/
+__pycache__/
+
+# Generated PyInstaller output
+/build/
+/dist/
+/Noetic Margins.spec
+
+# Local PDF files
+pdfs/*
+!pdfs/.gitkeep
+
+# Local settings and secrets
+.vscode/
+.env
+.env.*
+*.pdf
