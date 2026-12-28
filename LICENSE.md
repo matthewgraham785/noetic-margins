@@ -4,7 +4,7 @@ This is a source-available license, not an open-source license.
 
 - Licensor: Matthew Graham
 - Publishing brand: MG Design
-- Permission requests: [hello@mgdesign.com](mailto:hello@mgdesign.com)
+- Permission requests: [hello@mgdesignexcellence.com](mailto:hello@mgdesignexcellence.com)
 - Version and effective date: 1.0, 2026-12-28
 
 ## 1. Scope

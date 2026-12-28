@@ -2210,7 +2210,7 @@ class MainWindow(QMainWindow):
 
         add_text("Created and developed by Matthew Graham")
 
-        add_text("Contact: hello@mgdesign.com")
+        add_text("Contact: hello@mgdesignexcellence.com")
 
         add_text(
             "A personal research notebook for reading papers, "

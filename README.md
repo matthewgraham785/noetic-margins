@@ -3,7 +3,7 @@
 ![Noetic Margins: A personal research notebook for academic reading](docs/images/banner.png)
 
 Created and developed by **Matthew Graham** under the **MG Design** brand.
-For feedback and licensing inquiries, contact [hello@mgdesign.com](mailto:hello@mgdesign.com).
+For feedback and licensing inquiries, contact [hello@mgdesignexcellence.com](mailto:hello@mgdesignexcellence.com).
 
 A local-first academic research workspace built with Python and PySide6.
 I built it to keep the questions I ask before reading a paper alongside the

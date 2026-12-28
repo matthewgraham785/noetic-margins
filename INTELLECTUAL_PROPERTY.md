@@ -34,6 +34,6 @@ or a mandatory citation condition.
 ## Permissions
 
 See the [license](LICENSE.md) and [component notices](THIRD_PARTY_NOTICES.md).
-Contact Matthew Graham at [hello@mgdesign.com](mailto:hello@mgdesign.com)
+Contact Matthew Graham at [hello@mgdesignexcellence.com](mailto:hello@mgdesignexcellence.com)
 for permission requests or feedback. Do not solicit code
 contributions until terms for using and distributing contributions are defined.

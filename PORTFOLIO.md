@@ -2,7 +2,7 @@
 
 **Matthew Graham** · Creator and developer · MG Design
 
-Human-Centered AI · Python · PySide6 · [Contact](mailto:hello@mgdesign.com)
+Human-Centered AI · Python · PySide6 · [Contact](mailto:hello@mgdesignexcellence.com)
 
 I wanted to learn Python, so I picked something I needed as I started
 reading academic papers. My first goal was simple: add a paper to a list
