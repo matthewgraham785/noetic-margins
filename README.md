@@ -58,7 +58,9 @@ and change a paper's reading status without opening an edit form.
 
 I started this project as a Python beginner because I wanted to learn by building a tool I'd actually use. I decide what I want the app to do, write the Python in VS Code, and try each feature myself.
 
-I use OpenAI Codex as a guide. It explains Python concepts, provides code that I paste into VS Code, reviews my changes, helps me debug, and runs tests. I also ask Codex to draft and update this README and my private development log. I review those updates and handle the Git commits myself.
+I use OpenAI Codex as a guide. It explains Python concepts, provides code that I paste into VS Code, reviews my changes, helps me debug, and runs tests. I also ask Codex to draft and update this README and my private development log.
+
+I review changes and usually commit them myself. For the public release, I asked Codex to make and push some commits on my behalf and publish the Windows preview on GitHub.
 
 My goal is to be able to explain how the code works, why I made each decision, and what I learned when something went wrong.
 

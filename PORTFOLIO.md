@@ -57,7 +57,9 @@ I chose the problem, designed the workflow, implemented features in VS Code,
 tested the application and reviewed changes. I used OpenAI Codex for
 instruction, code I incorporated, debugging, tests and documentation.
 I also delegated specific work directly, including regression tests,
-packaging and licensing research. I review and commit the changes.
+packaging and licensing research. I usually handle Git commits myself.
+For the public release, I asked Codex to make and push some commits on
+my behalf and publish the Windows preview on GitHub.
 
 For technical review, see the [desktop interface](main.py),
 [shared library logic](paper_library.py), [recovery tests](tests/),
