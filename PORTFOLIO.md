@@ -62,4 +62,7 @@ packaging and licensing research. I review and commit the changes.
 For technical review, see the [desktop interface](main.py),
 [shared library logic](paper_library.py), [recovery tests](tests/),
 and [development disclosure](README.md#how-im-learning-python).
-The Windows preview is internal pending [redistribution review](THIRD_PARTY_NOTICES.md).
+
+[Noetic Margins 2.0 Preview 2](https://github.com/matthewgraham785/noetic-margins/releases/tag/v2.0.0-preview.2)
+is available as a public prerelease for Windows 10 and 11 (64-bit).
+The release page includes the installer, setup instructions and checksums.
