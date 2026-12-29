@@ -1,9 +1,15 @@
-# Noetic Margins Preview 2: Windows x64 Qt source candidate
+# Noetic Margins Preview 2: Windows x64 Qt sources
 
-Internal review only. This is not a claim of complete source delivery.
-The source archive includes the six upstream tarballs and Qt-sources.txt.
-Check each SHA-256 against that manifest before extracting into separate
-directories. Each upstream component retains its own license.
+The [public release](https://github.com/matthewgraham785/noetic-margins/releases/tag/v2.0.0-preview.2) includes the following files:
+
+- `Noetic-Margins-Preview-2-Qt-sources.zip`: six upstream archives and their manifest.
+- `Qt-PDF-source-supplement.zip`: matching Qt PDF and Chromium changes.
+- `Noetic-Margins-Qt-Notices.zip`: additional licenses and native build inventories.
+
+Check the downloads against `SHA256SUMS.txt` and `Qt-Supplement-SHA256.txt`.
+Extract the six archives, then follow the supplement README to apply the
+matching files. The earlier review note inside the base ZIP predates this
+supplement. Running `prepare-qt-sources.ps1` alone only creates the base ZIP.
 
 ## How the inputs map to the build
 
@@ -31,7 +37,7 @@ Use a matched set of libraries, plugins and bindings where required. Do
 not overwrite unrelated files or install excluded plugins. Start the copy
 and inspect loaded module paths and versions. Test PDF, input and restart.
 
-## Before public distribution
+## Checks for subsequent releases
 
 Confirm matching upstream configuration, patches, installation information
 and any additional build inputs. Include any missing material. Publish the

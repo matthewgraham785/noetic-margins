@@ -2,9 +2,9 @@
 
 **Where reading becomes thinking.**
 
-Design reference for the Version 1.8 Windows desktop preview. The [README](README.md)
-describes what works today. The decisions below guide development; approval
-does not mean every feature ships in 1.8.
+[Noetic Margins 2.0 Preview 2](https://github.com/matthewgraham785/noetic-margins/releases/tag/v2.0.0-preview.2) is available for Windows x64.
+The [README](README.md) covers current use. The roadmap records earlier
+design decisions and includes proposals that have not shipped.
 
 ## Purpose
 
@@ -16,7 +16,7 @@ to review and share manually. Nothing is uploaded automatically.
 
 ## Version 1.8 delivery order
 
-The core workflows for A through F are working. G is underway, with the core features of G1 through G4 implemented.
+These milestones describe the desktop work that led to Preview 2.
 
 - **A. Paper management:** Share the Add/Edit form, check duplicates, support
   status and attachment changes, protect drafts, and confirm deletion.
@@ -27,11 +27,11 @@ The core workflows for A through F are working. G is underway, with the core fea
   library indexes. Permanent IDs identify records independently of display order.
 - **E. Dashboard:** Add sidebar navigation, reading progress, and recent papers.
 - **F. Export and recovery:** Export Markdown, manage and preview backups,
-  and validate them before restoration. Crash recovery is still planned.
+  and validate them before restoration. Offer recovery for unfinished research drafts.
 - **G. Design and testing:** Apply the visual identity and accessibility
   preferences. Test real reading and writing sessions before packaging.
 
-Version 2.0 targets a packaged Windows application with double-click launch.
+The Windows installer supports launching the desktop app without Python.
 PDF annotations, page-linked notes, and note revision history can follow the
 core reading workflow.
 
@@ -44,8 +44,7 @@ the library or a second implementation of matching and validation rules.
 **P7.4 approved:** The owner reviewed the README and screenshots. Lead with the reading workspace, author
 credit and personal motivation. Use the dashboard and library to show the
 rest of the workflow. Link the [gallery](GALLERY.md) and [guide](GUIDE.md).
-Plan a source and portfolio release first, with binaries deferred.
-Keep the distribution hold in effect until review and explicit approval.
+The public source snapshot and Windows prerelease are available separately.
 
 **P7.2 approved:** The [academic portfolio](PORTFOLIO.md) credits Matthew
 Graham as creator and developer and MG Design as the brand. Use examples
@@ -53,11 +52,9 @@ from building and testing the notebook to show self-directed Python learning
 and research habits. Keep AI-assisted development distinct from optional
 Markdown sharing.
 
-**Redistribution verification:** Package only allowlisted,
-checksum-verified upstream archives for review. Keep them separate from
-the installer and publish neither until release review is complete.
-Require the Microsoft x64
-runtime separately rather than shipping app-local Microsoft runtime DLLs.
+**Redistribution verification:** Keep checksum-verified sources separate
+from the installer. Publish both with the matching notices and checksums.
+Require the Microsoft x64 runtime separately rather than shipping app-local Microsoft runtime DLLs.
 Use the Windows UCRT. The owner reported a successful laptop test without
 the bundled software OpenGL fallback. Verify the missing-runtime prompt
 separately on a clean Windows system. Include the Qt
@@ -67,18 +64,16 @@ not raw PyInstaller defaults. Omit the unused Qt Virtual Keyboard plugin
 and its dependency chain. Remove only named obsolete DLLs during upgrades.
 The owner tested the updated build and reported no issues with the research
 workflow. Keep the exclusions in future builds. Retest Windows touch and
-assistive input separately before release.
+assistive input separately on Windows.
 
-Proposed terms allow personal use,
-teaching, funded academic research and private modifications. Commercial use
-and redistribution require written permission, subject to independent rights.
-Credit Matthew Graham as creator and MG Design as the brand. Review the
-drafts and bundled dependencies before any public release.
+The [license](LICENSE.md) permits personal study, teaching, funded academic
+research and private modifications within its terms. Commercial use and
+redistribution require written permission, subject to independent rights.
+Credit Matthew Graham as creator and MG Design as the brand.
 
-Keep the development repository private. Prepare a history-free public
-snapshot and document the unsigned installer, its SHA-256 checksum and
-known limitations before distribution. Publisher verification is separate
-from the MG Design brand.
+The public repository began with a clean source snapshot. Keep private
+history separate. Publish checksums and known limitations with each installer.
+The MG Design brand does not imply a verified Windows publisher identity.
 
 Quick status changes save immediately in My Library and Paper Details.
 After sorting, keyboard focus follows the paper. If filtering hides it,
@@ -108,7 +103,7 @@ to delay packaging for every optional enhancement.
 | G4 | **Core complete.** Full notebook beside the PDF and three focus modes. | Preserve drafts, page, zoom, and layout when changing modes. |
 | G5 | **Core complete.** Settings, scaling, About, keyboard navigation, accessibility and shortcut customization. | Remaining native and end-to-end checks move to G7. |
 | G6 | **Complete.** Protected saves, permanent IDs, draft recovery, backup retention and individual paper recovery. | Rerun the recovery suite after changes to persistence or recovery. |
-| G7 | **Preview review.** Workflow continuity passed offscreen. | Review a history-free distribution and document outstanding native display checks before release. |
+| G7 | **Preview published.** Workflow continuity passed offscreen. | Remaining checks include live multi-monitor and Windows contrast changes. |
 
 ### Approved decisions
 
@@ -128,7 +123,7 @@ to delay packaging for every optional enhancement.
 14. **Data protection:** Recover drafts, clean up failed saves, introduce stable identifiers, and distinguish manual from scheduled backups.
 15. **Branding:** Use the flat D1 symbol, consistent outline icons, and MG Design attribution.
 16. **Release testing:** Test real reading and writing sessions, both themes, scaling, keyboard access, and recovery.
-17. **About and feedback:** Provide version and privacy information in 1.8. Add voluntary contact and feedback options before public release.
+17. **About and feedback:** Show the version, privacy information and contact email.
 
 ## Navigation and research
 
@@ -390,10 +385,8 @@ undo and redo, when adding new bindings.
   Place **Development Transparency** between privacy and acknowledgments.
   Credit OpenAI Codex for development assistance and distinguish that help
   from the app's local file export, which does not call an AI service.
-- **Before public release:** Add verified repository and support links for bug
-  reports, feature requests, general feedback, and developer contact. Consider
-  GitHub Issues and a dedicated email address. Label public channels clearly.
-  Let users review and copy the version and basic diagnostics themselves.
+- **Preview 2 r1:** About shows hello@mgdesignexcellence.com for feedback.
+  Additional support links and copyable diagnostics are possible future work.
 - **Later, only if useful:** Consider an integrated feedback form. Never
   automatically send papers, notes, personal information, or library contents.
   No hosting or account system is required for the planned links.
@@ -524,8 +517,8 @@ the draft, explain the problem, and allow retry. Do not silently navigate away.
 
 Confirm destructive actions, back up before deletion or restoration, and
 validate backups before applying them. Removing a paper must never automatically
-delete its PDF. Library backups contain paths, not PDF files. Paper history,
-journal recovery and advanced restoration previews remain candidates.
+delete its PDF. Library backups contain paths, not PDF files. Paper history
+and advanced restoration previews remain candidates. Journal drafts already support recovery.
 
 ## Keyboard activation (G7.5A)
 

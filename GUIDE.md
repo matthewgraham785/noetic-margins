@@ -1,6 +1,19 @@
 # Noetic Margins | User and technical guide
 
-[Project overview](README.md) · [Windows setup](#windows-test-build-preview-2) · [Command line](#how-to-run) · [Recovery tests](#run-the-recovery-tests)
+[Project overview](README.md) · [Windows setup](#install-on-windows) · [Command line](#how-to-run) · [Recovery tests](#run-the-recovery-tests)
+
+## Install on Windows
+
+Open the [public Preview 2 release](https://github.com/matthewgraham785/noetic-margins/releases/tag/v2.0.0-preview.2) and download
+`Noetic-Margins-2.0-Preview-2-Setup-x64-r1.exe` under **Assets**.
+Use the r1 installer for the corrected contact address. GitHub's automatic
+source archives reflect the original tag, not the contact correction.
+
+Windows 10 or 11 x64 is required. The installer is unsigned. Follow the
+release notes to verify the download and check prerequisites. No Python
+installation is needed. If you already have a library, back it up and copy
+your PDFs separately before running Setup. For help, contact
+[hello@mgdesignexcellence.com](mailto:hello@mgdesignexcellence.com).
 
 ## Long-Term Vision
 
@@ -37,11 +50,9 @@ filter, change the status filter to **All Statuses** to see the paper again.
 
 ### Building the Windows installer
 
-For internal source review, download the six archives in the
-[Qt manifest](assets/licenses/Qt-sources.txt) to `build/qt-sources`.
-Run `.\packaging\prepare-qt-sources.ps1` from the project root. It checks
-the hashes and creates a ZIP under `dist/source-review`. See the
-[review guide](packaging/QT-SOURCE-REVIEW.md) before distributing anything.
+These are developer instructions, not installation steps. For source review,
+see the [Qt source guide](packaging/QT-SOURCE-REVIEW.md). The packaging
+script creates the base archive only; Preview 2 also needs the PDF supplement.
 
 After building Preview 2 below, compile with Inno Setup 6 (tested with 6.7.3):
 
@@ -49,15 +60,14 @@ After building Preview 2 below, compile with Inno Setup 6 (tested with 6.7.3):
 & "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" packaging\windows-installer.iss
 ```
 
-For internal testing only: `dist\compliance-installer\Noetic-Margins-2.0-Preview-2-Compliance-Setup-x64.exe`.
-The candidate uses the system [Microsoft Visual C++ v14 x64 runtime](https://aka.ms/vc14/vc_redist.x64.exe)
+The Inno Setup script produces a local test installer at
+`dist\compliance-installer\Noetic-Margins-2.0-Preview-2-Compliance-Setup-x64.exe`.
+Both local and public builds use the [Microsoft Visual C++ v14 x64 runtime](https://aka.ms/vc14/vc_redist.x64.exe)
 (14.44.35211 or newer). If prompted, install or repair it using Microsoft's
 installer, then rerun Setup. It is not included in the download.
 This uses the existing application ID and will update an existing preview.
-The older installer in `dist\installer` still includes Qt Virtual Keyboard.
-The earlier audit build passed a manual Windows walkthrough covering typing, PDF
-reading, notes and keyboard navigation. Public distribution remains on hold
-while we review the [remaining licensing requirements](THIRD_PARTY_NOTICES.md).
+The public installer excludes Qt Virtual Keyboard. See the
+[third-party notices](THIRD_PARTY_NOTICES.md) for dependencies and sources.
 Setup targets the current user's Programs folder, adds a Start menu shortcut
 and offers a desktop shortcut. The installed app shares the Preview 2 test build's
 research folder. The compliance candidate passed a manual laptop walkthrough.
@@ -227,7 +237,9 @@ When adding or editing a paper, a project-relative PDF path such as this is reco
 pdfs/example-paper.pdf
 ```
 
-The app resolves relative PDF paths from the folder containing `paper_library.py`. Absolute paths still work. A "Found" result means the path points to a file. The app does not check its PDF contents yet.
+Source runs resolve relative paths from the folder containing `paper_library.py`.
+The installed app uses `%LOCALAPPDATA%\Noetic Margins` instead. Absolute paths
+also work. A "Found" result confirms file existence, not that the PDF can be read.
 
 ### Open a PDF on Windows
 
@@ -319,8 +331,8 @@ Quick Add assigns a permanent internal `paper_id` and saves the basic paper deta
 - Version 1.5: Data reliability, automatic backups, and restoration
 - Version 1.6: Export selected papers and research notes to Markdown for ChatGPT
 - Version 1.7 (complete): Dates added, DOIs, source URLs, duplicate warnings, numbered search results with match details, and an interactive reading dashboard
-- Version 1.8 (in progress): Build the Noetic Margins desktop interface with PySide6
-- Version 2.0 (planned): Package the tested GUI as a Windows desktop application
+- Version 1.8: Built the PySide6 desktop interface.
+- Version 2.0 Preview 2: Published the Windows x64 installer as a prerelease.
 
 ### Version 1.8 milestones
 
@@ -334,7 +346,7 @@ The desktop preview lets you search and sort your library, read a PDF beside you
 | D. Library navigation | **Complete.** Search, see where matches occur, sort columns, and combine status, tag, and year filters. |
 | E. Dashboard | **Complete.** Resume reading, open papers, and add journal entries from the dashboard. |
 | F. Export and recovery | **Complete.** Export selected papers to Markdown, create and preview backups, and restore the library. |
-| G. Design and testing | **In progress.** G5 core accessibility and settings are complete. G6 covers research protection and recovery. G7 includes accessibility and release testing. |
+| G. Design and testing | **Shipped in Preview 2.** Includes settings, keyboard navigation and recovery. See G7 for remaining native Windows checks. |
 
 ### G6.1: Reliable saves and backups
 
@@ -420,7 +432,7 @@ notes and journal entries. The Preview 1 to Preview 2 upgrade passed both
 an isolated Windows test and a manual upgrade of an existing installation.
 Live multi-monitor and Windows contrast changes remain unverified.
 
-The [design roadmap](DESIGN.md#milestone-g-roadmap) also covers preferences, accessibility, data protection, and release testing. Contact and feedback links are planned before public release. Windows packaging remains the Version 2.0 goal.
+The [design roadmap](DESIGN.md#milestone-g-roadmap) describes the decisions behind Preview 2 and proposals for later versions.
 
 ## Noetic Margins GUI Preview
 
@@ -689,7 +701,7 @@ If a save fails or the app detects that the paper changed elsewhere, the form st
 3. Click **Save Paper**. The form requires a title and author, cleans up tags and the PDF path, normalizes the DOI, and records today's date.
 4. If the DOI or the title and publication year match an existing paper, choose **No** to keep editing or **Yes** to add another copy. **Cancel** or **Esc** asks before discarding form changes.
 
-After a successful save, the table refreshes automatically. The first save creates `papers.json`. Each subsequent save backs up the previous library in `backups/` before replacing it. If the app can't read the JSON or write the file, it shows an error and keeps the form open. See the [design guide](DESIGN.md) for the planned interface.
+After a successful save, the table refreshes automatically. The first save creates `papers.json`. Each subsequent save backs up the previous library in `backups/` before replacing it. If the app can't read the JSON or write the file, it shows an error and keeps the form open. See the [design guide](DESIGN.md) for the interface design.
 
 ### GUI development in VS Code
 

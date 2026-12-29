@@ -41,7 +41,7 @@ build's `_internal/assets/licenses` directory. Preserve the complete files.
 | [PySide6, Shiboken6 and Qt](https://doc.qt.io/qtforpython-6/) 6.12.1 | Review every shipped module and plugin separately. For LGPLv3 components include prominent notice, GPLv3 and LGPLv3 texts, corresponding source access and replacement instructions. |
 | [Qt PDF 6.140.0](https://doc.qt.io/qt-6/qtpdf-licensing.html) and PDFium | [PDFium, Chromium and embedded notices](assets/licenses/QtPDF-6.140.0-notices.txt). This software is based in part on the work of the Independent JPEG Group. |
 | Qt 6.12.1 modules | [Module and plugin source acknowledgments](assets/licenses/Qt-6.12.1-notices.txt), including optional components. |
-| [Qt Virtual Keyboard](https://doc.qt.io/qt-6/qtvirtualkeyboard-index.html) | GPLv3 or commercial. Present in the original Preview 2; excluded from the audit candidate. |
+| [Qt Virtual Keyboard](https://doc.qt.io/qt-6/qtvirtualkeyboard-index.html) | GPLv3 or commercial. Present in an earlier test build; excluded from the public Windows installer. |
 | [PyInstaller 6.22.3](assets/licenses/PyInstaller-6.22.3.txt) | Build tool and bootloader; see the GPL exception and [Apache 2.0](assets/licenses/Apache-2.0.txt) for applicable files. |
 | [Inno Setup 6.7.3](assets/licenses/Inno-Setup-6.7.3.txt) | Installer created with Inno Setup by Jordan Russell and Martijn Laan. Preserve embedded credits. |
 | Other runtime files | OpenSSL 3.0.20 (Apache 2.0), libffi, codecs, Expat and Unicode data. The compliance candidate uses Windows' UCRT and the separately installed Microsoft x64 runtime. Earlier builds included local Microsoft DLLs and software OpenGL. |

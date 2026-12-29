@@ -11,7 +11,8 @@ notes I take while reading and the conclusions I reach afterward.
 
 [Download Windows x64 Preview 2](https://github.com/matthewgraham785/noetic-margins/releases/tag/v2.0.0-preview.2) · [Academic portfolio](PORTFOLIO.md) · [Screenshot gallery](GALLERY.md) · [Run from source](#how-to-run) · [Full guide](GUIDE.md)
 
-Choose the Setup executable under Assets. This unsigned preview runs on Windows
+Choose the Setup executable ending in `x64-r1.exe` under Assets.
+This unsigned preview runs on Windows
 10 or 11 x64 without Python. See the release notes for prerequisites, checksums
 and backup instructions.
 
@@ -72,7 +73,8 @@ I also delegated specific implementation tasks to Codex, including automated tes
 
 ## How to run
 
-For the Windows desktop preview, install Python 3.14 and run these commands in PowerShell from the project root:
+The Windows installer does not require Python. To run **from source** instead,
+install Python 3.14 and run these commands in PowerShell from the project root:
 
 ```powershell
 py -3.14 -m venv .venv
